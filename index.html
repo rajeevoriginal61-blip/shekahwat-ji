@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashish - Bio Profile</title>
+    <style>
+        /* --- CSS STYLES --- */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        :root {
+            --primary-color: #ff4081; /* Pink theme */
+            --secondary-color: #3f51b5;
+            --bg-color: #fdfbf7;
+            --card-bg: #ffffff;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 4rem 1rem;
+            background: linear-gradient(135deg, #fff0f3 0%, #e3f2fd 100%);
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-color: #ddd;
+            border: 4px solid white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            object-fit: cover;
+            margin-bottom: 1rem;
+            /* Placeholder color if no image */
+            background-image: url('https://via.placeholder.com/150/FF4081/FFFFFF?text=K'); 
+            background-size: cover;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: #222;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Sections */
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--primary-color);
+            padding-left: 10px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Grid for details */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .detail-item {
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+
+        .detail-item strong {
+            color: var(--primary-color);
+            display: block;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .detail-item span {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        /* Skills Section */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: var(--primary-color);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .skill-tag.level {
+            background: var(--secondary-color);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #333;
+            color: white;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .nav-links { display: none; } /* Simple hide for mobile in this basic code */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Kashish</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- If you have a real photo, replace the 'src' below with your image file name -->
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Profile Photo" class="profile-img">
+        
+        <h1>Kashish</h1>
+        <p>Aspirant Engineer | JEE Candidate</p>
+        <p style="font-size: 1rem; margin-top: 10px;">📍 Sikar District, Rajasthan</p>
+    </section>
+
+    <div class="container">
+        
+        <!-- About / Personal Info -->
+        <div id="about">
+            <h2 class="section-title">Personal Profile</h2>
+            <div class="card">
+                <p>Hello! I am <strong>Kashish</strong>, a dedicated student from Sikar, Rajasthan. I am currently focused on my JEE preparations and building a strong foundation in science and technology. I am known for my positive attitude and quick learning ability.</p>
+                
+                <div class="info-grid" style="margin-top: 20px;">
+                    <div class="detail-item">
+                        <strong>Location</strong>
+                        <span>Sikar, Rajasthan</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Current Focus</strong>
+                        <span>JEE Mains & Advanced</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Education & Coaching -->
+        <div id="education">
+            <h2 class="section-title">Education & Preparation</h2>
+            
+            <div class="card">
+                <div class="info-grid">
+                    <div class="detail-item">
+                        <strong>10th Standard</strong>
+                        <span>91% Marks</span>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <strong>Coaching Institute</strong>
+                        <span>PhysicsWallah (PW)</span>
+                    </div>
+
+                    <div class="detail-item">
+                        <strong>Batch Name</strong>
+                        <span>Lakshya JEE Batch</span>
+                    </div>
+                </div>
+                <p style="margin-top: 15px; color: #555;">
+                    Currently enrolled in the prestigious <strong>PhysicsWallah Lakshya JEE Batch</strong>. This program provides comprehensive guidance for the Joint Entrance Examination, focusing on Physics, Chemistry, and Mathematics.
+                </p>
+            </div>
+        </div>
+
+        <!-- Skills -->
+        <div id="skills">
+            <h2 class="section-title">Skills & Abilities</h2>
+            <div class="card">
+                <div class="skills-container">
+                    <div class="skill-tag level">Very Good Communication</div>
+                    <div class="skill-tag">Public Speaking</div>
+                    <div class="skill-tag">Quick Learner</div>
+                    <div class="skill-tag">Time Management</div>
+                    <div class="skill-tag">Problem Solving</div>
+                    <div class="skill-tag">Teamwork</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Bio-Data of Kashish. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Simple script for smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
